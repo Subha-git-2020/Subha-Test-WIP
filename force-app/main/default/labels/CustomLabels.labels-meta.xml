@@ -19,7 +19,7 @@
         <language>en_US</language>
         <protected>true</protected>
         <shortDescription>Test 3</shortDescription>
-        <value>test value 3 modified in branch dev1</value>
+        <value>test value 3 in dev2 on 1 st dec</value>
     </labels>
     <labels>
         <fullName>Test_4</fullName>
